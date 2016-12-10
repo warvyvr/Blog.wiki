@@ -1,3 +1,3 @@
-Welcome to the Blog wiki!
+Welcome to wiki!
 
-see the `pages` for more.
+
